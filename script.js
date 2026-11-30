@@ -1,7 +1,7 @@
 function configureLinks() {
   return {
     twitter: 'https://x.com',
-    pumpFun: 'https://pump.fun'
+    pumpFun: 'https://pump.fun/coin/6xiyAvNcphKuwykZmMReZ1S1k1j4YCC6AvWSznvQpump'
   };
 }
 
